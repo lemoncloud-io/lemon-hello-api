@@ -72,7 +72,7 @@
     },
     "overrides": {
         "deepmerge": "$deepmerge",
-        "minimatch": "^11.0.4",
+        "minimatch": "^11.0.31",
         "test-exclude": {
             ".": "^7.0.2",
             "glob": "^14.0.2"
